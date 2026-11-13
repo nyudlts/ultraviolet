@@ -4,6 +4,7 @@ body {
 
   font-family: Lato, sans-serif;
 
+  // Typography and links
   a,
   .ui.breadcrumb & {
     color: @linkColor;
@@ -33,7 +34,7 @@ body {
     font-family: Lato, sans-serif;
   }
 
-  // Please document this
+  // Navigation
   #invenio-menu .right.menu .ui.button {
     background-color: #fff2;
     color: #FFFFFF;
@@ -51,11 +52,8 @@ body {
   }
   // Top Navbar Links
   #invenio-nav .item a {
-    //color: #ffffff !important;
     &:focus {
-      //color: #ffffff !important;
       background-color: inherit;
-      //box-shadow: 0 0 1px 1px #ec00f4;
       outline: 3px solid @linkColorActive !important;
     }
 
@@ -75,6 +73,8 @@ body {
       }
     }
   }
+
+  // Record metadata
   #record-info {
     .right span:first-child {
       padding-right: 1.5em !important;
@@ -83,29 +83,25 @@ body {
       margin: 0 0.25rem 0 0 !important;
    }
   }
+
+  // Search
   .ui.search.button {
     background-color: @searchButtonColor  !important;
 
     &:hover {
       background-color: @searchButtonColorHover  !important;
-      // color: @searchButtonColorTextColor;
-      // text-shadow: @searchButtonColorTextShadow;
     }
 
     &:focus {
       background-color: @searchButtonColorFocus;
-      //  color: @searchButtonColorTextColor;
-      //text-shadow: @searchButtonColorTextShadow;
     }
 
     &:active {
       background-color: @searchButtonColorDown;
-      //color: @searchButtonColorTextColor;
-      //text-shadow: @searchButtonColorTextShadow;
     }
   }
 
-  // metadata tags
+  // Search result metadata
   .ui.label {
 
     &,
@@ -176,6 +172,7 @@ body {
     font-family: Lato, sans-serif;
   }
 
+  // Banners
   .inv-banner {
     a, a:link, a:hover {
       color: inherit;
@@ -217,6 +214,8 @@ body {
       }
     }
   }
+
+  // Community pages
   .fallback_image, img.fallback_image, .ui.image.community-header-logo, .community-image {
     max-width: 0;
     display: none !important;
@@ -261,6 +260,7 @@ body {
     }
   }
 
+  // Layout utilities
   .wrap-long-link {
     overflow-wrap: break-word;
     word-wrap: break-word;
