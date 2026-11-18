@@ -126,3 +126,11 @@
 /***********************************************
         NYU custom variables (not found in iRDM, invenio-theme, or SemanticUI)
 ***********************************************/
+
+@nyuWhite: #ffffff;
+@nyuBlack: #000000;
+@nyuNavigationButtonBorderColor: #ffffff9e;
+@nyuBannerTextColor: #eaddf9;
+@nyuBannerDescriptionColor: #d6c8e5;
+@nyuBannerLinkUnderlineColor: #f1e5ffa5;
+@nyuCommunityTabHoverBorderColor: #7203bb45;

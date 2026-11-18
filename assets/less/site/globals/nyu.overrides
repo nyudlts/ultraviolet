@@ -36,11 +36,11 @@ body {
 
   // Navigation
   #invenio-menu .right.menu .ui.button {
-    background-color: #fff2;
-    color: #FFFFFF;
+    background-color: @signupColor;
+    color: @nyuWhite;
     text-shadow: none;
     background-image: none;
-    box-shadow: inset 0px 0px 0px 1px #ffffff9e;
+    box-shadow: inset 0px 0px 0px 1px @nyuNavigationButtonBorderColor;
     @media screen and (max-width: @largestTabletScreen) {
       background-color: @loginSignupMobileBackground;
       border-color: transparent;
@@ -59,17 +59,17 @@ body {
 
     &:active,
     &:hover:focus {
-      color: #ffffff;
+      color: @nyuWhite;
       outline: none;
     }
 
   }
   #rdm-burger-menu-icon {
     .navicon {
-      background: #fff !important;
+      background: @nyuWhite !important;
       &:before,
       &:after {
-        background:#fff !important;
+        background: @nyuWhite !important;
       }
     }
   }
@@ -189,12 +189,12 @@ body {
     }
     .ui.container.page-subheader-outer {
       background-color: @secondaryColor;
-      color: #eaddf9;
-      text-shadow: 0px 0px 2px black;
+      color: @nyuBannerTextColor;
+      text-shadow: 0px 0px 2px @nyuBlack;
       min-height: 3rem;
     }
     .description {
-      color: #d6c8e5;
+      color: @nyuBannerDescriptionColor;
     }
     .ui.container.page-subheader  {
       padding-left: 0;
@@ -204,13 +204,13 @@ body {
       } 
       a, a:link, a:hover {
         text-transform: uppercase;
-        color:#eaddf9;
-        text-decoration: underline solid #f1e5ffa5;
+        color: @nyuBannerTextColor;
+        text-decoration: underline solid @nyuBannerLinkUnderlineColor;
         text-underline-offset: 2px;
       }
       a:hover {
-        color:#ffffff;
-        text-decoration: underline solid #ffffff;
+        color: @nyuWhite;
+        text-decoration: underline solid @nyuWhite;
       }
     }
   }
@@ -241,10 +241,10 @@ body {
         padding-bottom: .5em;
         
         &:hover {
-          border-color: #7203bb45;
+          border-color: @nyuCommunityTabHoverBorderColor;
         }
         &:active, &:focus-visible {
-          border-color: #7203bb45;
+          border-color: @nyuCommunityTabHoverBorderColor;
           outline:none ;
         }
 
