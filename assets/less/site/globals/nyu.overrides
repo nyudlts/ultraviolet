@@ -294,3 +294,15 @@ body {
     font-weight: normal;
   }
 }
+
+@media only screen and (max-width: @largestMobileScreen) {
+  #invenio-nav.ui.stackable.menu > .item.logo {
+    margin-top: auto;
+    margin-bottom: auto;
+  }
+  .rdm-logo {
+    max-height: 5.35714286rem;
+    max-width: 250px !important;
+    width: 75%;
+  }
+}
