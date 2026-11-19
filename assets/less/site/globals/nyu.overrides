@@ -73,7 +73,9 @@ body {
       }
     }
   }
-
+  #rdm-burger-toggle { 
+    right: 0 !important;
+  }
   // Record metadata
   #record-info {
     .right span:first-child {
@@ -192,6 +194,7 @@ body {
       color: @nyuBannerTextColor;
       text-shadow: 0px 0px 2px @nyuBlack;
       min-height: 3rem;
+      padding-bottom: 0;
     }
     .description {
       color: @nyuBannerDescriptionColor;
