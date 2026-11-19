@@ -199,8 +199,7 @@ body {
     .ui.container.page-subheader  {
       padding-left: 0;
       .page-subheader-element {
-        padding-left: 0;
-        padding-right: 0;
+        padding: 1rem 0;
       } 
       a, a:link, a:hover {
         text-transform: uppercase;
