@@ -98,3 +98,7 @@ fixture-map.json
 
 # celery files
 celerybeat-schedule.*
+
+agents.md
+
+CLAUDE.md
