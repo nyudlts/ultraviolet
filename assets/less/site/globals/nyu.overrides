@@ -4,6 +4,7 @@ body {
 
   font-family: Lato, sans-serif;
 
+  // Typography and links
   a,
   .ui.breadcrumb & {
     color: @linkColor;
@@ -33,13 +34,13 @@ body {
     font-family: Lato, sans-serif;
   }
 
-  // Please document this
+  // Navigation
   #invenio-menu .right.menu .ui.button {
-    background-color: #fff2;
-    color: #FFFFFF;
+    background-color: @signupColor;
+    color: @nyuWhite;
     text-shadow: none;
     background-image: none;
-    box-shadow: inset 0px 0px 0px 1px #ffffff9e;
+    box-shadow: inset 0px 0px 0px 1px @nyuNavigationButtonBorderColor;
     @media screen and (max-width: @largestTabletScreen) {
       background-color: @loginSignupMobileBackground;
       border-color: transparent;
@@ -51,30 +52,31 @@ body {
   }
   // Top Navbar Links
   #invenio-nav .item a {
-    //color: #ffffff !important;
     &:focus {
-      //color: #ffffff !important;
       background-color: inherit;
-      //box-shadow: 0 0 1px 1px #ec00f4;
       outline: 3px solid @linkColorActive !important;
     }
 
     &:active,
     &:hover:focus {
-      color: #ffffff;
+      color: @nyuWhite;
       outline: none;
     }
 
   }
   #rdm-burger-menu-icon {
     .navicon {
-      background: #fff !important;
+      background: @nyuWhite !important;
       &:before,
       &:after {
-        background:#fff !important;
+        background: @nyuWhite !important;
       }
     }
   }
+  #rdm-burger-toggle { 
+    right: 0 !important;
+  }
+  // Record metadata
   #record-info {
     .right span:first-child {
       padding-right: 1.5em !important;
@@ -83,29 +85,25 @@ body {
       margin: 0 0.25rem 0 0 !important;
    }
   }
+
+  // Search
   .ui.search.button {
     background-color: @searchButtonColor  !important;
 
     &:hover {
       background-color: @searchButtonColorHover  !important;
-      // color: @searchButtonColorTextColor;
-      // text-shadow: @searchButtonColorTextShadow;
     }
 
     &:focus {
       background-color: @searchButtonColorFocus;
-      //  color: @searchButtonColorTextColor;
-      //text-shadow: @searchButtonColorTextShadow;
     }
 
     &:active {
       background-color: @searchButtonColorDown;
-      //color: @searchButtonColorTextColor;
-      //text-shadow: @searchButtonColorTextShadow;
     }
   }
 
-  // metadata tags
+  // Search result metadata
   .ui.label {
 
     &,
@@ -176,6 +174,7 @@ body {
     font-family: Lato, sans-serif;
   }
 
+  // Banners
   .inv-banner {
     a, a:link, a:hover {
       color: inherit;
@@ -192,31 +191,33 @@ body {
     }
     .ui.container.page-subheader-outer {
       background-color: @secondaryColor;
-      color: #eaddf9;
-      text-shadow: 0px 0px 2px black;
+      color: @nyuBannerTextColor;
+      text-shadow: 0px 0px 2px @nyuBlack;
       min-height: 3rem;
+      padding-bottom: 0;
     }
     .description {
-      color: #d6c8e5;
+      color: @nyuBannerDescriptionColor;
     }
     .ui.container.page-subheader  {
       padding-left: 0;
       .page-subheader-element {
-        padding-left: 0;
-        padding-right: 0;
+        padding: 1rem 0;
       } 
       a, a:link, a:hover {
         text-transform: uppercase;
-        color:#eaddf9;
-        text-decoration: underline solid #f1e5ffa5;
+        color: @nyuBannerTextColor;
+        text-decoration: underline solid @nyuBannerLinkUnderlineColor;
         text-underline-offset: 2px;
       }
       a:hover {
-        color:#ffffff;
-        text-decoration: underline solid #ffffff;
+        color: @nyuWhite;
+        text-decoration: underline solid @nyuWhite;
       }
     }
   }
+
+  // Community pages
   .fallback_image, img.fallback_image, .ui.image.community-header-logo, .community-image {
     max-width: 0;
     display: none !important;
@@ -242,10 +243,10 @@ body {
         padding-bottom: .5em;
         
         &:hover {
-          border-color: #7203bb45;
+          border-color: @nyuCommunityTabHoverBorderColor;
         }
         &:active, &:focus-visible {
-          border-color: #7203bb45;
+          border-color: @nyuCommunityTabHoverBorderColor;
           outline:none ;
         }
 
@@ -261,25 +262,30 @@ body {
     }
   }
 
+  // Layout utilities
   .wrap-long-link {
     overflow-wrap: break-word;
     word-wrap: break-word;
     -ms-word-break: break-all;
     word-break: break-all;
     word-break: break-word;
- }
- #deposit-form {
-  .page-subheader-element {
+  }
+  #deposit-form {
+    .page-subheader-element {
     // This is the community name at the top of the deposit form. Also the image which is currently hidden
     font-size: 1.6rem;
     padding-left: 0;
     padding-right: 0;
+    }
+    .page-subheader-outer {
+      margin-top: 1em;
+    }
   }
-  .page-subheader-outer {
-    margin-top: 1em;
+  footer#rdm-footer-element .ui.header {
+    // Overriding https://github.com/inveniosoftware/invenio-app-rdm/blob/master/invenio_app_rdm/theme/assets/semantic-ui/less/invenio_app_rdm/theme/elements/header.overrides#L51
+    word-break: normal;
   }
- }
-}
+} 
 
 .sticky-file-warning-cell .ui.warning.message {
   position: sticky;
@@ -292,5 +298,17 @@ body {
     font-family: Lato, sans-serif;
     font-size: 1.6rem;
     font-weight: normal;
+  }
+}
+
+@media only screen and (max-width: @largestMobileScreen) {
+  #invenio-nav.ui.stackable.menu > .item.logo {
+    margin-top: auto;
+    margin-bottom: auto;
+  }
+  .rdm-logo {
+    max-height: 5.35714286rem;
+    max-width: 250px !important;
+    width: 75%;
   }
 }

@@ -28,9 +28,9 @@
 
 @darkGray: #333;
 @signupColor: #fff2;
+@mutedTextColor: #5a5a5a;
 
 @red: #db0363;
-//@red: #c40057;
 @green: #009b8a;
 @footerLightColor: #320054;
 @footerDarkColor: #220038;
@@ -75,6 +75,8 @@
 
 /* Warning */
 @warningColor : #F2C037;
+@warningButtonColor: #7F5E06;
+@warningButtonHover: #4e3900;
 @warningBorderColor : #C9BA9B;
 @warningBackgroundColor : #FFFAF3;
 @warningHeaderColor : #794B02;
@@ -126,3 +128,11 @@
 /***********************************************
         NYU custom variables (not found in iRDM, invenio-theme, or SemanticUI)
 ***********************************************/
+
+@nyuWhite: #ffffff;
+@nyuBlack: #000000;
+@nyuNavigationButtonBorderColor: #ffffff9e;
+@nyuBannerTextColor: #eaddf9;
+@nyuBannerDescriptionColor: #d6c8e5;
+@nyuBannerLinkUnderlineColor: #f1e5ffa5;
+@nyuCommunityTabHoverBorderColor: #7203bb45;
