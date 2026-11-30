@@ -269,19 +269,23 @@ body {
     -ms-word-break: break-all;
     word-break: break-all;
     word-break: break-word;
- }
- #deposit-form {
-  .page-subheader-element {
+  }
+  #deposit-form {
+    .page-subheader-element {
     // This is the community name at the top of the deposit form. Also the image which is currently hidden
     font-size: 1.6rem;
     padding-left: 0;
     padding-right: 0;
+    }
+    .page-subheader-outer {
+      margin-top: 1em;
+    }
   }
-  .page-subheader-outer {
-    margin-top: 1em;
+  footer#rdm-footer-element .ui.header {
+    // Overriding https://github.com/inveniosoftware/invenio-app-rdm/blob/master/invenio_app_rdm/theme/assets/semantic-ui/less/invenio_app_rdm/theme/elements/header.overrides#L51
+    word-break: normal;
   }
- }
-}
+} 
 
 .sticky-file-warning-cell .ui.warning.message {
   position: sticky;
