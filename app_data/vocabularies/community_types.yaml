@@ -1,0 +1,15 @@
+- id: "event"
+  title:
+    en: "Event"
+- id: "journal"
+  title:
+    en: "Journal"
+- id: "organization"
+  title:
+    en: "Organization"
+- id: "project"
+  title:
+    en: "Project"
+- id: "topic"
+  title:
+    en: "Topic"
