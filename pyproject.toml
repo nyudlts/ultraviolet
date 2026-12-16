@@ -39,3 +39,4 @@ include = '''
     | invenio.cfg
 )
 '''
+target-version = ['py314']
