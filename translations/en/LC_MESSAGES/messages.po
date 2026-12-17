@@ -1,3 +1,10 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
 msgid "The record is publicly accessible, but files are restricted to users with access."
 msgstr "The files associated with this metadata record are restricted to members of the NYU community."
 
