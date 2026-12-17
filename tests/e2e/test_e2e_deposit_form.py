@@ -39,6 +39,7 @@ def test_element_not_in_deposit_form1(
     awards_v,
     creatorsroles_v,
     geospatial_resource_type_v,
+    removal_reasons_v,
     browser,
 ):
     """Test for hidding References field on deposit form"""
