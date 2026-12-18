@@ -106,6 +106,24 @@
   tags:
     - depositable
     - linkable
+- id: publication-journal
+  props:
+    csl: journal
+    datacite_general: Journal
+    datacite_type: ''
+    openaire_resourceType: '43'
+    openaire_type: publication
+    schema.org: https://schema.org/ScholarlyArticle
+    subtype: publication-journal
+    subtype_name: Journal
+    type: publication
+    type_icon: file alternate
+    type_name: Publication
+  title:
+    en: Journal
+  tags:
+    - depositable
+    - linkable
 - id: publication-article
   props:
     csl: article-journal
